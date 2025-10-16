@@ -13,7 +13,6 @@ It demonstrates the use of **POSIX threads (pthreads)** and **mutex locks** to m
 - [Program Behavior](#program-behavior)
 - [Implementation Details](#implementation-details)
 - [Example Output](#example-output)
-- [License](#license)
 
 ---
 
@@ -62,10 +61,6 @@ philo/
 ├── input_check.c # Argument validation and error handling
 └── philos.png # (Optional) Diagram or visual explanation
 
-yaml
-Kodu kopyala
-
----
 
 ## ⚙️ Usage
 
@@ -78,16 +73,14 @@ make
 Example with 5 philosophers:
 
 bash
-Kodu kopyala
 ./philo 5 800 200 200
 Example with must-eat limit:
 
 bash
-Kodu kopyala
 ./philo 5 800 200 200 7
+
 3️⃣ Clean Up
 bash
-Kodu kopyala
 make clean     # remove object files
 make fclean    # remove object files and binary
 make re        # recompile everything
@@ -135,8 +128,7 @@ Termination Conditions:
 The program monitors both death detection and satisfaction completion within an infinite loop until one condition is met.
 
 🧾 Example Output
-csharp
-Kodu kopyala
+
 0 1 is thinking.
 0 2 is thinking.
 10 1 has taken a fork.
